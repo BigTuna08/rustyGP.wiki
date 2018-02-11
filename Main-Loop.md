@@ -17,3 +17,14 @@ The Programs must contain a Vector of bytes (u8 in rust), known as its genotype.
 A default implementation of Population Initializer is the SimplePopInit struct, which takes 2 parameters, pop_size, and prog_length, an returns a Population of pop_size Programs, each prog_length bytes long.  
 
 When implementing this interface, you must consider how to construct the population, as well as individual programs. Consider what your implementation of Population and Program each will look like.  
+
+
+### 2. Parent Selectors  
+Parent selectors are used for selecting members of the population to be used for creating offspring.  They take a reference to the Population, and returns a Vector of references to Programs in the Population which will serve as parents.  
+
+By default Programs have a floating point value which represents its fitness, and can be used when selecting parents. (Idea) Less general selectors can be implemented by user to take advantage of other information from Program implementation.  
+
+
+### 3. Offspring Creators
+
+  
