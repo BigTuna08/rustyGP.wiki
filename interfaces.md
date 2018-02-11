@@ -12,10 +12,10 @@
 `new_pop() -> Population`  
 
 ### Parent Selector
-`select_parents(pop: &Population) -> Vec<Program>`  
+`select_parents(pop: &Population) -> Vec<&Program>`  
 
 ### Offspring Creator
-`create_offspring(parents: &Vec<Program>, number: u32) -> Vec<Program>`  
+`create_offspring(parents: Vec<&Program>, number: u32) -> Vec<Program>`  
  
 ### Evaluator
 `evaluate_progs(&mut Vec<Programs>) -> ()  //sets fitness for Programs`  
