@@ -1,6 +1,6 @@
 [[https://github.com/BigTuna08/rustyGP/blob/master/img/gp-flow.png]]
 
-The main loop 
+Once a population has been initialized, the main loop of the system repeats through 2.-6., until the termination condition, defined in the [examiner](Main-Loop#6-examiners) is meant.  
 
 1. [Population Initializers](Main-Loop#1-population-initializers)
 2. [Parent Selectors](Main-Loop#2-parent-selectors)
