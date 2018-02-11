@@ -1,5 +1,5 @@
-* [Initializers](Main-Loop#1-initializers)
-* [Parent Selectors](Main-Loop#2-parent-selectors)
+* [1) Initializers](Main-Loop#1-initializers)
+* [2) Parent Selectors](Main-Loop#2-parent-selectors)
 * [Offspring Creators](Main-Loop#3-offspring-creators)
 * [Evaluators](Main-Loop#4-evaluators)
 * [Survivor Selectors](Main-Loop#5-initializers)
