@@ -1,5 +1,5 @@
 ### Program
-`geno_ref() -> &Vec<u8> //gives a reference to the programs genotype` 
+`geno_ref() -> &Vec<u8> //gives a reference to the programs genotype`   
 `mut_geno_ref() -> &mut Vec<u8> //gives a mutable reference to the programs genotype`
 `get_fitness() -> f32`  
 `set_fitness(fitness: f32) -> () `  
