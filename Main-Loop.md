@@ -26,5 +26,17 @@ By default Programs have a floating point value which represents its fitness, an
 
 
 ### 3. Offspring Creators
+Offspring creators create new programs through the mutation and/or recombination. Given a Vector of references to parent Programs, Offspring creators return a Vector of new Programs. Offspring creators will contain Mutators & Recombiners, and the logic for applying them. 
 
-  
+An aim for this project is to have a library of Mutators & Recombiners which can be used along with user defined ones to build Offspring Creators. 
+
+### 4. Evaluators
+Evaluators have the responsibility of interpreting the Programs, and assigning fitness values (and often phenotypes) to the Programs, using FitFuncts and GPMaps.
+
+In the simplest Programs in this system, such as SimpleProg, do not have phenotypes, only fitness values. In this case the Evaluator simply evaluates the genotype of the program, and assigns it a fitness value.
+
+In the case of Programs with phenotypes, such as SimpleProgPheno, evaluators first evaluate and assign the Programs phenotype using a GPMap, and then assign a fitness values based on the phenotype using a FitFunct. It is also possible for a Program implementation to have multiple phenotypes. In this case user must implement GPMap(s) to map genotype to phenotypes, and a FitFunct which makes use of the multiple phenotypes.
+
+### 5. Survivor Selectors
+
+
