@@ -3,6 +3,7 @@
 Once a population has been initialized, the main loop of the system repeats through 2.-6., until the termination condition, defined in the [examiner](Main-Loop#6-examiners) is meant.  
 
 1. [Population Initializers](Main-Loop#1-population-initializers)  
+
 Used to create the initial Population of programs, through the new_pop() method.  
 The Population must contain a Vector of Programs, known as its members.  
 The Programs must contain a Vector of bytes (u8 in rust), known as its genotype.   
