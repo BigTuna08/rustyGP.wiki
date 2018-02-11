@@ -7,5 +7,5 @@ Welcome to the gp wiki!
   * [Offspring Creators](System-Overview#4-offspring-creators)
   * [Evaluators](System-Overview#5-evaluators)
   * [Survivor Selectors](System-Overview#6-initializers)
-  * [Evaluators](System-Overview#7-evaluators)
+  * [Examiner](System-Overview#7-examiners)
   * [Terminating](System-Overview#8-parent-selectors)
