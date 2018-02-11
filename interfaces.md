@@ -26,5 +26,6 @@
 ### Examiner
 `examine(pop: &Population) -> ()  // checks for termination, and can record data`  
 `is_terminated() -> bool  `  
+`examine_count() -> u32 //return number of examinations made`  
 
 
