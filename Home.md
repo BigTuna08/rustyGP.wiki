@@ -1,7 +1,7 @@
-Welcome to the gp wiki!
+Welcome to the rustyGP wiki!
 
 * [System Overview](System-Overview#1)
-  * [Interfaces](interfaces)
   * [Main Loop](main-loop)
+  * [Interfaces](interfaces)
   * [Program Representation](prog-reps)
   
