@@ -38,5 +38,9 @@ In the simplest Programs in this system, such as SimpleProg, do not have phenoty
 In the case of Programs with phenotypes, such as SimpleProgPheno, evaluators first evaluate and assign the Programs phenotype using a GPMap, and then assign a fitness values based on the phenotype using a FitFunct. It is also possible for a Program implementation to have multiple phenotypes. In this case user must implement GPMap(s) to map genotype to phenotypes, and a FitFunct which makes use of the multiple phenotypes.
 
 ### 5. Survivor Selectors
+Survivor selectors are used to decide which programs will be in the Population in the next generation. They consume the current Population, and list of offspring, and return a new Population. The new Population may only contain programs from the offspring, or may also include programs from previous generations, depending on the user implementation.  
 
+### 6. Examiners
+Examiners look at new Population once created, and have two roles in the system. The first is to record information (such as the best, worst and average fitness values), and the second is to determine termination of the algorithm. 
 
+Termination conditions could be based on # of generations, best fitness, fitness change rate, for example.
