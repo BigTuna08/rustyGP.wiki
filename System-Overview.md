@@ -2,6 +2,6 @@ RustyGP is designed to be a general purpose system for Linear Genetic Programmin
 
 * [Main Loop](main-loop)
 * [Interfaces](interfaces)
-* [Program Representation](prog-reps)
+* [Program Representation](GP-Representation)
 
 
