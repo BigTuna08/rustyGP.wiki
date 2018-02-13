@@ -1,4 +1,4 @@
-[[https://github.com/BigTuna08/rustyGP/blob/master/img/gp-flow.png]]
+[[https://github.com/BigTuna08/rustyGP/blob/master/DOC/img/gp-flow.png]]
 
 Once a population has been initialized, the main loop of the system repeats through 2.-6., until the termination condition, defined in the [examiner](Main-Loop#6-examiners) is meant.  
 
